@@ -1,3 +1,5 @@
+
+
 # Android自定义View圆形进度条  满足绝大部分业务需求 自带了进度条动画
 ### 如果对你有帮助点个star⭐️行不行 谢谢大佬！
 
@@ -23,7 +25,7 @@
 
 | 方法  | 作用 |
 | ---------- | -----------|
-| `setProgress` `setProgress`  | 设置当前进度   |
+| `setProgress(progress: Int)`   | 设置当前进度   |
 | `setMaxProgress` `getMaxProgress`  | 设置最大进度   |
 | `setProgressSmooth(startProgress: Int, endProgress: Int, during: Long)`   |   从进度a变化到进度b（自带动画）  |
 
@@ -63,5 +65,3 @@
         anim.start()
     }
  ```
-
-
